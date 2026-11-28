@@ -18,6 +18,22 @@
       "override": true
     },
     {
+      "src": "^/formazione-fotografica/api/(.*)$",
+      "methods": ["POST"],
+      "dest": "https://formazione-fotografica.vercel.app/api/$1",
+      "override": true,
+      "transforms": [
+        {
+          "type": "request.headers",
+          "op": "set",
+          "target": {
+            "key": "origin"
+          },
+          "args": "https://formazione-fotografica.vercel.app"
+        }
+      ]
+    },
+    {
       "src": "^/formazione-fotografica/(.*)$",
       "dest": "https://formazione-fotografica.vercel.app/$1",
       "override": true
