@@ -11,6 +11,18 @@
       "destination": "https://formazione-fotografica.vercel.app/:path*"
     }
   ],
+  "routes": [
+    {
+      "src": "^/formazione-fotografica/?$",
+      "dest": "https://formazione-fotografica.vercel.app/",
+      "override": true
+    },
+    {
+      "src": "^/formazione-fotografica/(.*)$",
+      "dest": "https://formazione-fotografica.vercel.app/$1",
+      "override": true
+    }
+  ],
   "redirects": [
     {
       "source": "/blog/posts/:path*",
