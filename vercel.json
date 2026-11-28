@@ -1,6 +1,16 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/formazione-fotografica",
+      "destination": "https://formazione-fotografica.vercel.app/"
+    },
+    {
+      "source": "/formazione-fotografica/:path*",
+      "destination": "https://formazione-fotografica.vercel.app/:path*"
+    }
+  ],
   "redirects": [
     {
       "source": "/blog/posts/:path*",
