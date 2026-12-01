@@ -63,7 +63,7 @@ _Pierluigi Collina. Ritratto in bianco e nero fine-art. [Vedi il portfolio →](
 - Valorizza la luce e la forma, rendendo ogni volto più scultoreo.
 - Si presta alla stampa fine-art su carte di pregio, da conservare.
 
-[![Foto in bianco e nero: ritratto artistico di Claudia Koll, stampa fine-art](https://www.eliocarchidi.com/_astro/foto-edizioni-cornici-gallerie-fotografiche.C3YfnNln_Z16Ev4l.webp)](/portfolio)
+[![Foto in bianco e nero: ritratto artistico di Claudia Koll, stampa fine-art](https://media.eliocarchidi.com/uploads/2026/claudia-koll-ritratto-giovanile-elio-carchidi-anni-90.jpg)](/portfolio)
 
 _Claudia Koll. Il bianco e nero porta in primo piano lo sguardo. [Scopri altri ritratti →](/portfolio)_
 
@@ -71,7 +71,7 @@ _Claudia Koll. Il bianco e nero porta in primo piano lo sguardo. [Scopri altri r
 
 [Breve paragrafo: luce che usi, pellicola o digitale, post-produzione, stampa su carta cotone, durata della sessione.] Ogni **foto in bianco e nero** nasce da un dialogo con chi si siede davanti all'obiettivo, e si conclude con una stampa pensata per durare.
 
-[![Foto bianco e nero: ritratto di Marcel Jacob, fotografia d'autore di Elio Carchidi](https://media.eliocarchidi.com/uploads/2026/04/A-Marcel-Jacob-Ritratto.jpg)](/portfolio)
+[![Foto bianco e nero: ritratto di Dino Zoff, fotografia d'autore di Elio Carchidi](https://media.eliocarchidi.com/uploads/2026/dino-zoff-ritratto-bianco-e-nero-elio-carchidi.jpg)](/portfolio)
 
 _Dino Zoff. Un volto, una storia, nessun colore a distrarre. [Vai al portfolio →](/portfolio)_
 
