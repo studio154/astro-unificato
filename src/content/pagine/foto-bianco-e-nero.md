@@ -20,7 +20,7 @@ Sono Elio Carchidi, fotografo ritrattista a Roma. In questa pagina ti racconto c
 
 ## Come è iniziata la mia passione per la foto bianco e nero
 
-Tutto è cominciato in casa, con una camera oscura improvvisata in uno stanzino di 1m x 1.5m, intorno al 1980. Un ingranditore Durts, tre bacinelle (sviluppo, arresto, fissaggio) e una lampada rossa. Ricordo ancora l’odore dei chimici che si fondeva con l’odore del cibo che arrivava dalla cucina posta a fianco.
+Tutto è cominciato in casa, con una camera oscura improvvisata in uno stanzino di 1m x 1.5m, intorno al 1980. Un ingranditore Durst, tre bacinelle (sviluppo, arresto, fissaggio) e una lampada rossa. Ricordo ancora l’odore dei chimici che si fondeva con l’odore del cibo che arrivava dalla cucina posta a fianco.
 
 Avevo imparato le prime tecniche già negli anni ’70 seguendo un corso della Scuola Radio Elettra di Torino, la prima Scuola per corrispondenza esistente in Italia.
 
