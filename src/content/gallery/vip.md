@@ -29,11 +29,15 @@ images:
     alt: "Ritratti di Personaggi Noti Biagio Izzo"
     title: "Biagio Izzo"
     class: "lg:col-span-1 "
+  - url: "https://media.eliocarchidi.com/uploads/2012/05/Ritratto_Fotografico_Flavio_Insinna.jpg"
+    alt: "Ritratti di Personaggi Noti Flavio Insinna"
+    title: "Flavio Insinna"
+    class: "lg:col-span-1 "
   - url: "https://media.eliocarchidi.com/uploads/2026/04/A-Claudia-Koll-Meditazione-Big.jpg"
     alt: "Ritratti di Personaggi Noti Claudia Koll"
     title: "Claudia Koll"
     class: "lg:col-span-1 "
-  - url: "https://media.eliocarchidi.com/uploads/2026/04/A-Dino-Zoff-Calciatore-Ritratto.jpg"
+  - url: "https://media.eliocarchidi.com/uploads/2026/dino-zoff-ritratto-colore-elio-carchidi.jpg"
     alt: "Ritratti di Personaggi Noti Dino Zoff"
     title: "Dino Zoff"
     class: "lg:col-span-1 "
@@ -155,3 +159,4 @@ images:
     title: "Omar Kamal"
     class: "lg:col-span-2"
 ---
+
