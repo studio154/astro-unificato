@@ -1,40 +1,42 @@
 ---
-// Fundations
-import BaseLayout from "@/layouts/BaseLayout.astro";
-import Text from "@/components/fundations/elements/Text.astro";
-import Wrapper from "@/components/fundations/containers/Wrapper.astro";
-// Content
+import BaseLayout from "@/layouts/LayoutLegacy.astro";
 import { getCollection } from "astro:content";
+
 const allPosts = await getCollection("posts");
 const tags = [...new Set(allPosts.map((post) => post.data.tags).flat())].sort(
   (a, b) => a.localeCompare(b, "it")
 );
-const pageTitle = "Tag Index";
+const pageTitle = "Argomenti del blog";
 ---
 
-<BaseLayout pageTitle={pageTitle}>
-  <section>
-    <Wrapper variant="standard" class="py-24 lg:pt-48">
-      <Text tag="h1" variant="textBase" class="font-medium text-base-900">
-        Tag directory</Text
-      >
+<BaseLayout title={pageTitle}>
+  <section class="mx-auto w-full max-w-7xl px-6 py-16 md:py-24">
+    <header class="mb-10 max-w-2xl border-b border-neutral-200 pb-8">
+      <p class="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">
+        Blog
+      </p>
+      <h1 class="font-serif text-4xl font-light tracking-tight text-neutral-950 md:text-5xl">
+        Argomenti
+      </h1>
+      <p class="mt-4 text-base leading-relaxed text-neutral-600">
+        Esplora gli articoli per tema.
+      </p>
+    </header>
 
-      <ol role="list" class="flex flex-col mt-8 gap-1">
-        {
-          tags.map((tag, index) => (
-            <li>
-              <Text
-                tag="a"
-                variant="textSM"
-                class="capitalize  text-base-500 hover:text-base-900 border-black/20 duration-300"
-                href={`/blog/tags/${tag}`}
-              >
-                {tag}
-              </Text>
-            </li>
-          ))
-        }
-      </ol>
-    </Wrapper>
+    <ul class="grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        tags.map((tag) => (
+          <li>
+            <a
+              class="flex min-h-14 items-center justify-between gap-4 rounded-lg border border-neutral-200 bg-white px-5 py-4 text-base text-neutral-800 no-underline transition hover:border-neutral-400 hover:bg-neutral-50"
+              href={`/blog/tags/${tag}`}
+            >
+              <span class="capitalize">{tag}</span>
+              <span aria-hidden="true" class="text-neutral-400">→</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 </BaseLayout>
