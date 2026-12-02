@@ -6,20 +6,23 @@ const allPosts = await getCollection("posts");
 const tags = [...new Set(allPosts.map((post) => post.data.tags).flat())].sort(
   (a, b) => a.localeCompare(b, "it")
 );
-const pageTitle = "Argomenti del blog";
+const pageTitle = "Argomenti di fotografia | Blog di Elio Carchidi";
+const pageDescription =
+  "Esplora gli articoli di Elio Carchidi su fotografia, ritratto, tecnica, attrezzatura e professione fotografica.";
 ---
 
-<BaseLayout title={pageTitle}>
+<BaseLayout title={pageTitle} description={pageDescription}>
   <section class="mx-auto w-full max-w-7xl px-6 py-16 md:py-24">
     <header class="mb-10 max-w-2xl border-b border-neutral-200 pb-8">
       <p class="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">
         Blog
       </p>
       <h1 class="font-serif text-4xl font-light tracking-tight text-neutral-950 md:text-5xl">
-        Argomenti
+        Argomenti di fotografia
       </h1>
       <p class="mt-4 text-base leading-relaxed text-neutral-600">
-        Esplora gli articoli per tema.
+        Consulta gli articoli del blog per tema: ritratti, tecnica fotografica,
+        attrezzatura e professione.
       </p>
     </header>
 
