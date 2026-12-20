@@ -18,6 +18,8 @@ Sono Elio Carchidi, fotografo ritrattista a Roma. In questa pagina ti racconto c
 
 ![Foto bianco e nero: ritratto fine-art di uomo con luce laterale, Roma](https://media.eliocarchidi.com/uploads/2026/04/A-Marco-Leonardi-Ritratto.jpg)
 
+Se vuoi conoscere i grandi autori e capire come scegliere un fotografo, leggi la guida sui [fotografi bianco e nero](/fotografi-bianco-e-nero). Se cerchi un ritratto a Roma, trovi tutto nella pagina sul [ritratto bianco e nero a Roma](/ritratto-bianco-e-nero-roma).
+
 ## Come è iniziata la mia passione per la foto bianco e nero
 
 Tutto è cominciato in casa, con una camera oscura improvvisata in uno stanzino di 1m x 1.5m, intorno al 1980. Un ingranditore Durst, tre bacinelle (sviluppo, arresto, fissaggio) e una lampada rossa. Ricordo ancora l’odore dei chimici che si fondeva con l’odore del cibo che arrivava dalla cucina posta a fianco.
@@ -69,7 +71,7 @@ _Claudia Koll. Il bianco e nero porta in primo piano lo sguardo. [Scopri altri r
 
 ## Come lavoro oggi sulle foto in bianco e nero
 
-[Breve paragrafo: luce che usi, pellicola o digitale, post-produzione, stampa su carta cotone, durata della sessione.] Ogni **foto in bianco e nero** nasce da un dialogo con chi si siede davanti all'obiettivo, e si conclude con una stampa pensata per durare.
+Lavoro sia in digitale sia in pellicola, con luce controllata in studio e una post-produzione orientata alla stampa su carta cotone. Ogni **foto in bianco e nero** nasce da un dialogo con chi si siede davanti all'obiettivo, e si conclude con una stampa pensata per durare.
 
 [![Foto bianco e nero: ritratto di Dino Zoff, fotografia d'autore di Elio Carchidi](https://media.eliocarchidi.com/uploads/2026/dino-zoff-ritratto-bianco-e-nero-elio-carchidi.jpg)](/portfolio)
 
@@ -104,7 +106,7 @@ _Rispondo personalmente entro 48 ore._
 
 ## Ottieni una copia firmata di una mia fotografia
 
-Alcune delle mie immagini in bianco e nero, tra cui ritratti di persone conosciute, sono disponibili come stampe fine-art firmate. Ogni copia è stampata con cura su carta [tipo di carta], firmata a mano e accompagnata da [certificato di autenticità, se previsto].
+Alcune delle mie immagini in bianco e nero, tra cui ritratti di persone conosciute, sono disponibili come stampe fine-art firmate. Ogni copia è stampata con cura su carta cotone, firmata a mano e accompagnata da certificato di autenticità.
 
 **[Richiedi una stampa firmata →](/atelier/edizioni)**
 
