@@ -1,8 +1,10 @@
 ---
 title: "Imparare a fotografare come un fotografo professionista"
-pubDate: 2020-04-20
+pubDate: 2026-11-30
 description: "Fotografare come un professionista è un desiderio di molti, anche in un'epoca nella quale tutto sembra accadere con facilità. C'è una grande offerta di Corsi, T"
-image: ""
+image: "https://media.eliocarchidi.com/uploads/2018/03/grana-vs-bit-analogico-contro-digitale-1000.jpg"
+pageStyle: "wide"
+canonical: https://www.eliocarchidi.com/fotografare-come-un-professionista
 ---
 
 **Fotografare come un professionista** è un desiderio di molti, anche in un'epoca nella quale tutto sembra accadere con facilità. **C'è una grande offerta di Corsi**, Tutorial e Workshop di Fotografia ma **quello che manca è l'esperienza sul campo**.
