@@ -6,7 +6,7 @@ image: ""
 pageStyle: "wide"
 ---
 
-## Campagna Pubblicitaria Profumi e Cosmetici: un Caso Studio di Produzione Fotografica Advertising
+# Campagna Pubblicitaria Profumi e Cosmetici
 
 ---
 

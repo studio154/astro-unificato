@@ -1,11 +1,11 @@
 ---
-title: "Fotografia di Beauty"
+title: "Fotografia di Beauty: Portfolio | Elio Carchidi"
 pubDate: 2011-05-12
-description: "Guarda la Galleria sul mio sito web con le Fotografie di Beauty(//www.eliocarchidi.com/Fotografo_Professionista_Roma/Fotografia_Beauty/Fotografia_Beauty.html) !"
+description: "Portfolio fotografico beauty ed editorial: luce, bellezza e ritratto nel lavoro di Elio Carchidi a Roma."
 image: ""
 pageStyle: "wide"
 ---
-## elio
+# Fotografia di Beauty
 [**Guarda la Galleria sul mio sito web con le Fotografie di Beauty**](//www.eliocarchidi.com/Fotografo_Professionista_Roma/Fotografia_Beauty/Fotografia_Beauty.html)
 
 ![Sezione Fotografia di Beauty - Fotografo di Beauty](//www.eliocarchidi.com/img/Fotografo_Beauty_Roma.jpg)

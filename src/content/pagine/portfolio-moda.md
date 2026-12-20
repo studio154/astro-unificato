@@ -1,7 +1,7 @@
 ---
-title: "Fotografia di Moda"
+title: "Fotografia di Moda: Portfolio | Elio Carchidi"
 pubDate: 2011-05-12
-description: "Guarda la Galleria del mio sito con le Fotografie di Moda(//www.eliocarchidi.com/Fotografo_Professionista_Roma/Fotografia_Moda/Fotografi_Moda.html) !Sezione Fot"
+description: "Portfolio fotografico moda: campagne, ritratti e produzioni realizzate da Elio Carchidi a Roma."
 image: ""
 ---
 
