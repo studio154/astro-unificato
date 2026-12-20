@@ -7,103 +7,162 @@ pageStyle: "wide"
 canonical: https://www.eliocarchidi.com/fotografare-come-un-professionista
 ---
 
-**Fotografare come un professionista** è un desiderio di molti, anche in un'epoca nella quale tutto sembra accadere con facilità. **C'è una grande offerta di Corsi**, Tutorial e Workshop di Fotografia ma **quello che manca è l'esperienza sul campo**.
+# Come imparare a fotografare da professionista
 
-![Grana vs bit, analogico ve digitale](https://media.eliocarchidi.com/uploads/2018/03/grana-vs-bit-analogico-contro-digitale-1000.jpg)
+**Fotografare come un professionista** è un desiderio condiviso da molti appassionati di fotografia. Ma come si impara davvero a fotografare? Quanto contano la tecnica, l'attrezzatura, lo studio e l'esperienza?
 
-Fotografare come un professionista è un sogno che puoi realizzare anche tu!
+Oggi l'offerta di corsi di fotografia, tutorial, workshop e lezioni online è praticamente infinita. Eppure, c'è qualcosa che nessun tutorial può sostituire: **l'esperienza sul campo**.
 
-## Come imparare a fotografare da professionista nel 2020
+![Fotografia analogica e digitale](https://media.eliocarchidi.com/uploads/2018/03/grana-vs-bit-analogico-contro-digitale-1000.jpg)
 
-Ciao, sono **Elio Leonardo Carchidi** e qualche decina di anni fa mi trovavo esattamente dove sei tu in questo momento.
+Imparare a fotografare come un professionista è un obiettivo che puoi raggiungere anche tu.
 
-A dire il vero non proprio esattamente, ai miei tempi non c'era l'internet e ai miei tempi **il modo migliore per imparare a fotografare** era quello di leggere riviste, giornali, libri.
+## Dalla passione per la fotografia alla professione
 
-Sfogliavo le "pagine gialle" alla ricerca di un mentore, di una scuola di fotografia dove poter **apprendere la tecnica fotografica**.
+Sono Elio Leonardo Carchidi, fotografo e art director, e molti anni fa mi trovavo probabilmente nella tua stessa situazione: avevo una grande passione per la fotografia, tante domande e il desiderio di migliorare.
 
-Conta poco quello che è successo a me, quello che ti importa di sapere è che anche io ho provato le emozioni che provi tu in questo momento: ho così fortemente desiderato di voler crescere professionalmente che alla fine ce l'ho fatta.
+Naturalmente, ai miei tempi non esisteva Internet.
 
-Oggi credo di fare bene il mio mestiere e lo dimostra il fatto che **dopo 40 anni sono ancora qui a vivere di fotografia**.
+Per imparare a fotografare sfogliavo riviste specializzate, libri e pubblicazioni fotografiche. Cercavo persino sulle Pagine Gialle una scuola di fotografia, un professionista disposto a insegnarmi il mestiere, qualcuno da cui poter apprendere.
 
-Ho fatto quello che amavo – e ancora amo – fare perché le fondamenta sulle quali ho poggiato le basi della mie conoscenze erano e sono rimaste molto solide.
+Oggi, dopo oltre 50 anni di esperienza, continuo a vivere di fotografia e, soprattutto, a provare la stessa curiosità che mi ha spinto a iniziare.
 
-Ma all'inizio non avevo le competenze, o quantomeno non avevo coscienza di ciò che facevo, andavo a tentativi perdendo tempo e denaro.
+Ho avuto la fortuna di fare per tutta la vita quello che amavo fare.
 
-Poi un giorno ho finalmente capito che per **imparare a fotografare come un fotografo professionista** mi sarei dovuto affidare nelle mani di chi ne sapeva più di me e di **chi poteva svelarmi i segreti del mestiere**.
+Ma non è sempre stato così semplice.
 
-Avevo capito che per ottenere molto di più **avrei dovuto fare tanta esperienza**.
+## La differenza tra fare fotografie e sapere fotografare
 
-Le mie prime fotografie erano piatte e incoerenti, retoriche, simili a migliaia di altri immagini viste e riviste e già fatte da altri - non riuscivo a tradurre o** catturare le immagini esattamente come le vedevo dentro l'obiettivo** o nella mia testa.
+All'inizio le mie fotografie erano spesso piatte, poco personali, simili a migliaia di altre immagini che avevo già visto.
 
-Non sapevo come trovare la luce giusta e **come lavorare con il soggetto** che avevo davanti, sperimentavo, provavo e riprovavo, ma in effetti trovavo un'enorme difficoltà nel posizionare davanti alla macchina l'amica di turno che, bontà sua, mi concedeva il suo tempo per sperimentare.
+Non riuscivo a tradurre in fotografia quello che immaginavo.
 
-Non riuscivo a capire come avrei potuto **rendere più vive le mie immagini**.
+Avevo difficoltà a trovare la luce giusta, a valorizzare il soggetto e a costruire un'immagine capace di trasmettere qualcosa.
 
-Tutto è cambiato quando **ho incominciato a studiare i codici fotografici** seguendo i suggerimenti dei mentori che avevo scelto avendo avuto la fortuna di incrociare "casualmente" lungo la mia strada. È da loro che ho imparato i segreti fotografici mettendoli in pratica e questo mi ha aiutato a **catturare fantastiche memorie fotografiche**, belle e durature, semplicemente... ho creato un mio stile, una mia identità professionale e, che piaccia o no, ancora oggi **sono queste le cose che mi fanno emozionare**.
+Sperimentavo, provavo e riprovavo, ma senza avere ancora piena consapevolezza delle scelte che facevo.
 
-Oggi, dopo tanti anni passati dietro ad una macchina fotografica, ho deciso di **condividere tutto quello che conosco** con chi veramente lo vuole perché ho capito che posso **provare nuove emozioni** trasmettendo ad altri giovani e meno giovani appassionati, quello che ho appreso sulla fotografia.
+La svolta è arrivata quando ho incontrato persone che avevano più esperienza di me e dalle quali ho potuto apprendere i fondamenti della fotografia.
 
-Negli anni ho aiutato molti giovani fotografi, allievi e studenti, a **sfruttare in pieno la potenza della luce in studio**, ad **usare al meglio la propria fotocamera** e a **diventare degli ottimi professionisti**, questo mi ha regalato così tante soddisfazioni che quello che desidero è sempicemente tenerle vive.
+Ho iniziato a comprendere i codici del linguaggio fotografico, a utilizzare la luce in maniera consapevole e a sviluppare un mio modo di osservare la realtà.
 
-Alla fine quello che **mi piace è vedere le persone ridere ed essere felici**.
+È così che, nel tempo, ho costruito il mio stile e la mia identità professionale.
 
----
+## La tecnica fotografica è solo un punto di partenza
 
-### Vuoi sapere se sei pronto per imparare a fotografare?
+Conoscere diaframma, tempi di esposizione, ISO e profondità di campo è indispensabile, ma non basta.
 
----
+Un fotografo professionista deve anche sapere:
 
-#### Fotografare come un professionista non accade per caso, per fare belle immagini e vendersi bene come fotografo è necessario avere coscienza di quello che si fa
+- Leggere e interpretare la luce.
+- Comporre un'immagine con consapevolezza.
+- Valorizzare il soggetto fotografato.
+- Utilizzare i flash e l'illuminazione in studio.
+- Dirigere una persona davanti all'obiettivo.
+- Sviluppare uno stile fotografico riconoscibile.
+- Comprendere le esigenze del cliente.
+- Trasformare le proprie competenze in un'attività professionale sostenibile.
 
----
+Sono competenze che si acquisiscono studiando, sperimentando e confrontandosi con chi ha già affrontato situazioni professionali reali.
 
-- **Le tue foto sono piatte non sei del tutto convinto**, vorresti andare oltre.
+## Corsi di fotografia online: da dove cominciare?
 
-Se sei bloccato e hai bisogno di aiuto e vuoi superare le difficoltà, ho una serie di domande e di sfide da proporti.
+Oggi è possibile imparare a fotografare anche attraverso corsi online, tutorial, ebook e guide pratiche.
 
-Posso aiutarti a iniziare a muoverti nuovamente.
+Il vantaggio è quello di poter studiare secondo i propri ritmi, approfondendo gli argomenti che più interessano.
 
-Chiedimi una consulenza, a volte può bastare anche un'ora.
+Il rischio, però, è quello di accumulare informazioni senza riuscire a trasformarle in competenze concrete.
 
----
+Per questo ho creato uno spazio dedicato alla formazione fotografica, nel quale condivido le conoscenze e l'esperienza maturate in tanti anni di professione.
 
-- **Il lavoro non ti manca ma l'attività non cresce.** È facile farsi prendere la mano dalla guerra dei prezzi, abbassare le tariffe, spendere di più di quello che l'attività rende, fa parte del gioco è quello che accade sempre in qualunque business.
+Troverai risorse dedicate a:
 
-Io posso aiutarti a trovare delle soluzioni concentrandoti su quello che è davvero importante per crescere professionalmente e non rendere vano ogni sforzo.
+- Tecnica fotografica.
+- Fotografia di ritratto.
+- Illuminazione fotografica in studio.
+- Schemi di luce.
+- Composizione fotografica.
+- Fotografia in bianco e nero.
+- Miglioramento della qualità delle immagini.
 
----
+Alcune risorse sono gratuite, altre sono dedicate a chi desidera approfondire argomenti specifici.
 
-- **Vuoi fare soldi con la fotografia, desideri massimizzare il profitto.** È inutile negarlo, fare soldi regala a tutti grande soddisfazione.
+**[Scopri i corsi e le risorse di Formazione Fotografica](https://www.eliocarchidi.com/formazione-fotografica/)**
 
-Come puoi farne ancora di più?
+## Perché ho deciso di condividere la mia esperienza
 
-Forse ci sono cose che non hai ancora preso in considerazione oppure che hai trascurato?
+Dopo tanti anni trascorsi dietro una macchina fotografica, ho deciso di mettere a disposizione la mia esperienza di chi desidera crescere nella fotografia.
 
-Lascia che ti aiuti.
+Nel corso degli anni ho seguito studenti, appassionati e giovani fotografi, aiutandoli a comprendere la tecnica fotografica, a utilizzare la luce in studio e a migliorare la qualità delle proprie immagini.
 
----
+Trasmettere le proprie conoscenze è un modo per continuare a vivere la fotografia, osservandola anche attraverso gli occhi di chi sta imparando.
 
-- **Stai iniziando da zero e non sai da dove cominciare.** Un Workshop o un Corso di Fotografia può sembrare costoso per uno che è agli inizi.
+Per questo propongo consulenze individuali, lezioni e workshop dedicati a chi vuole approfondire la fotografia o affrontare con maggiore consapevolezza la professione.
 
-Non fare investimenti azzardati, incontriamoci, chiedimi una consulenza e magari eviterai di fare quel passo sbagliato che potrebbe costarti veramente caro. A volte una cosa semplice può evitare un problema complicato.
+## Come posso aiutarti a migliorare la tua fotografia?
 
----
+### Vuoi migliorare la qualità delle tue fotografie?
 
-### Le tariffe delle mie cosnulenze e lezioni
+Le tue immagini non ti soddisfano completamente? Ti sembra che manchino profondità, carattere o personalità?
 
-I costi per una mia consulenza partono **da 100€ a salire**.
-I prezzi dei Workshop vanno **dalle 370€ in su** (individuali e/o di gruppo)
+Possiamo analizzare insieme i tuoi lavori, individuare le criticità e capire come superarle, lavorando sulla luce, sulla composizione e sul linguaggio fotografico.
 
----
+### Vuoi imparare a utilizzare la luce in studio?
 
-### Sei interessato a fotografare come un professionista?
+La fotografia in studio offre possibilità espressive straordinarie, ma richiede la conoscenza delle tecniche di illuminazione.
 
-**Compila il modulo sottostante (SENZA ALCUN IMPEGNO)** e ti risponderò io personalmente, nel più breve tempo possibile, per mettere meglio a fuoco la soluzione migliore per te!
+Attraverso lezioni pratiche e workshop possiamo affrontare gli schemi di luce, l'utilizzo dei flash, i modificatori e le tecniche di ritratto.
 
-## Richiedi informazioni (senza alcun impegno)!
+### Vuoi diventare un fotografo professionista?
 
----
+Passare dalla fotografia amatoriale a quella professionale richiede competenze che vanno oltre la tecnica.
 
-Vuoi farmi solo una domanda?
-[Scrivimi via email!](https://www.eliocarchidi.com/pagina-contatti-fotografo/)
-Riceverai sempre la mia risposta.
+È necessario comprendere il mercato, definire il proprio posizionamento, costruire un portfolio e imparare a valorizzare economicamente il proprio lavoro.
+
+Posso aiutarti a individuare un percorso coerente con le tue capacità e le tue aspirazioni.
+
+### Sei già un fotografo professionista ma vuoi far crescere la tua attività?
+
+Lavorare molto non significa necessariamente guadagnare di più.
+
+A volte è necessario rivedere il proprio posizionamento, il portfolio, l'offerta commerciale o il modo in cui ci si presenta ai potenziali clienti.
+
+Una consulenza può essere l'occasione per analizzare la tua attività e individuare nuove opportunità di crescita.
+
+### Stai iniziando da zero e non sai da dove cominciare?
+
+Prima di acquistare attrezzature o investire in corsi, può essere utile capire quali siano le tue reali esigenze.
+
+Una prima consulenza ti aiuterà a orientarti, evitando spese inutili e individuando il percorso formativo più adatto ai tuoi obiettivi.
+
+## Consulenze fotografiche e workshop individuali
+
+Le consulenze fotografiche sono rivolte ad appassionati, studenti e professionisti che desiderano approfondire argomenti specifici o risolvere particolari difficoltà.
+
+- Consulenze fotografiche individuali.
+- Analisi e revisione del portfolio.
+- Tecniche di illuminazione in studio.
+- Fotografia di ritratto.
+- Workshop pratici individuali e di gruppo.
+- Consulenza per lo sviluppo dell'attività professionale.
+
+Ogni percorso viene definito in base alle conoscenze, alle esigenze e agli obiettivi del partecipante.
+
+## Imparare a fotografare gratuitamente
+
+Se preferisci iniziare a studiare fotografia in autonomia, puoi accedere alla mia raccolta di risorse formative online.
+
+Ho realizzato corsi, guide ed ebook dedicati alla fotografia, con l'obiettivo di rendere accessibili le conoscenze che ho acquisito durante la mia attività professionale.
+
+Puoi iniziare dalle risorse gratuite e approfondire successivamente gli argomenti che ti interessano.
+
+**[Accedi alla Formazione Fotografica di Elio Carchidi](https://www.eliocarchidi.com/formazione-fotografica/)**
+
+## Vuoi crescere professionalmente nella fotografia?
+
+Raccontami quali sono i tuoi obiettivi, quali difficoltà stai incontrando e cosa vorresti imparare.
+
+Ti risponderò personalmente per valutare insieme il percorso più adatto alle tue esigenze.
+
+**Richiedi informazioni senza impegno.**
+
+[Contattami via email](https://www.eliocarchidi.com/pagina-contatti-fotografo/)
