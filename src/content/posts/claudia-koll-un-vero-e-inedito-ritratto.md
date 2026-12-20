@@ -1,12 +1,14 @@
 ---
-title: "Claudia Koll: Ritratto classico inedito (senza photoshop)"
+title: "Claudia Koll: ritratto in bianco e nero inedito"
 team: "elio-carchidi"
 pubDate: 2012-01-08
-description: "Questa immagine rappresenta per me u..."
+description: "Il ritratto in bianco e nero inedito di Claudia Koll, realizzato in pellicola nella camera oscura di Elio Carchidi con luce naturale e stampa manuale."
 image:
-  url: "http:https://media.eliocarchidi.com/uploads/2011/09/Fotografia_Ritratto_Claudia_Koll1.jpg"
-  alt: "Claudia Koll: Ritratto classico inedito (senza photoshop)"
-tags: []
+  url: "https://media.eliocarchidi.com/uploads/2011/09/Fotografia_Ritratto_Claudia_Koll1.jpg"
+  alt: "Claudia Koll: ritratto in bianco e nero inedito"
+tags:
+  - Bianco e nero
+  - Ritratti
 ---
 
 <div class="separatore"></div>
@@ -49,3 +51,9 @@ La magia della Fotografia mi aveva regalato in quella occasione, e in molte altr
 
 Ma questo non vuol dire che la Fotografia ha finito di regalarmi emozioni.
 Le aspetto con pazienza... :-)
+
+## Approfondisci il mio lavoro in bianco e nero
+
+Per conoscere i grandi autori e capire come scegliere un ritratto in bianco e nero, leggi la [guida sui fotografi bianco e nero](/fotografi-bianco-e-nero).
+
+Puoi anche scoprire [come lavoro dalla camera oscura alla stampa fine-art](/foto-bianco-e-nero) oppure vedere le [sessioni di ritratto bianco e nero a Roma](/ritratto-bianco-e-nero-roma).
