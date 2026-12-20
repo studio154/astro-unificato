@@ -1,19 +1,27 @@
 ---
-title: "Pagina di Download Brochure Hairstyles"
+title: "Brochure Hairstyle e Moda Capelli"
 pubDate: 2016-01-11
-description: "Congratulazioni, ecco la tua raccolta! !Hairstyle e Moda Capelli(https://media.eliocarchidi.com/uploads/2013/03/Hairstyles_Acconciature_Fotolibro.png)"
-image: ""
+description: "Scarica gratuitamente la brochure fotografica Hairstyle e Moda Capelli di Elio Carchidi."
+canonical: "https://www.eliocarchidi.com/pagina-di-download-brochure-hairstyles"
+image: "https://media.eliocarchidi.com/uploads/2013/03/Hairstyles_Acconciature_Fotolibro.png"
+pageStyle: "wide"
 ---
+
+<div class="download-confirmation">
 
 # Congratulazioni, ecco la tua raccolta!
 
-![Hairstyle e Moda Capelli](https://media.eliocarchidi.com/uploads/2013/03/Hairstyles_Acconciature_Fotolibro.png)
+## Brochure Fotografica Hairstyle e Moda Capelli
 
- Brochure Fotografica Hairstyle e Moda Capelli
+![Brochure fotografica Hairstyle e Moda Capelli](https://media.eliocarchidi.com/uploads/2013/03/Hairstyles_Acconciature_Fotolibro.png)
 
-[Clicca su questo link o sul pulsante per scaricare la raccolta che hai richiesto!](https://download.eliocarchidi.com/b/H8J4k)
+Scarica gratuitamente la raccolta fotografica che hai richiesto.
 
-[SCARICA ORA!](https://download.eliocarchidi.com/b/H8J4k)
+<p style="text-align:center;">
+  <a href="https://download.eliocarchidi.com/b/H8J4k" class="cta-editoriale">
+    Scarica ora la brochure →
+  </a>
+</p>
 
 ---
 
@@ -27,7 +35,7 @@ Se trovi qualche refuso, e anche qualche errore grossolano segnalamelo.
 
 Se hai qualche domanda da pormi o hai bisogno di ricevere informazioni su qualunque argomento che riguardi la Fotografia sentiti libero/a di farlo.
 
-![firma fotografo elio carchidi](//https://media.eliocarchidi.com/uploads/2016/02/firma-elio-carchidi-e1460227577763.png)
+![Firma di Elio Carchidi](https://media.eliocarchidi.com/uploads/2016/02/firma-elio-carchidi-e1460227577763.png)
 
 ---
 
@@ -36,4 +44,6 @@ Se hai qualche domanda da pormi o hai bisogno di ricevere informazioni su qualun
 
 ---
 
-Per continuare a navigare il mio sito [ricomincia dalla home page](//www.eliocarchidi.com/).
+Per continuare a navigare il sito [ricomincia dalla home page](https://www.eliocarchidi.com/).
+
+</div>

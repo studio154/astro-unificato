@@ -1,21 +1,27 @@
 ---
-title: "Manuale di Fotografia di Ritratto. 8 Pose per Ritratti."
+title: "Manuale di Fotografia di Ritratto: 8 pose"
 pubDate: 2017-10-10
-description: "Congratulazioni, ecco il tuo manuale! !Manuale Fotografia di Ritratto Download Gratis(https://media.eliocarchidi.com/uploads/2017/10/Manuale-Fotografi"
-image: ""
+description: "Scarica gratuitamente il manuale di fotografia di ritratto con 8 pose da provare nello studio o in esterno."
+canonical: "https://www.eliocarchidi.com/manuale-fotografia-ritratto-8-pose-ritratti"
+image: "https://media.eliocarchidi.com/uploads/2017/10/Manuale-Fotografia-Ritratto-Gratis-Pose-Fotografiche-900-247x300.jpg"
+pageStyle: "wide"
 ---
+
+<div class="download-confirmation">
 
 # Congratulazioni, ecco il tuo manuale!
 
-[
+## Manuale di fotografia di ritratto: 8 pose da provare
 
-![Manuale Fotografia di Ritratto Download Gratis](https://media.eliocarchidi.com/uploads/2017/10/Manuale-Fotografia-Ritratto-Gratis-Pose-Fotografiche-900-247x300.jpg)
+![Manuale gratuito di fotografia di ritratto](https://media.eliocarchidi.com/uploads/2017/10/Manuale-Fotografia-Ritratto-Gratis-Pose-Fotografiche-900-247x300.jpg)
 
-](https://download.eliocarchidi.com/b/Awh75) Manuale Fotografia Ritratto Gratis. 8 Pose Fotografiche da Provare
+Scarica gratuitamente il manuale richiesto e scopri otto pose di ritratto da utilizzare nello studio o in esterno.
 
-[Clicca su questo link o sul pulsante per scaricare il libro che hai richiesto!](https://download.eliocarchidi.com/b/Awh75)
-
-[SCARICA ORA!](https://download.eliocarchidi.com/b/Awh75)
+<p style="text-align:center;">
+  <a href="https://download.eliocarchidi.com/b/Awh75" class="cta-editoriale">
+    Scarica ora il manuale →
+  </a>
+</p>
 
 ---
 
@@ -29,7 +35,7 @@ Se trovi qualche refuso, e anche qualche errore grossolano segnalamelo.
 
 Se hai qualche domanda da pormi o hai bisogno di ricevere informazioni su qualunque argomento che riguardi la Fotografia sentiti libero/a di farlo.
 
-![firma fotografo elio carchidi](//https://media.eliocarchidi.com/uploads/2016/02/firma-elio-carchidi-e1460227577763.png)
+![Firma di Elio Carchidi](https://media.eliocarchidi.com/uploads/2016/02/firma-elio-carchidi-e1460227577763.png)
 
 ---
 
@@ -38,4 +44,6 @@ Se hai qualche domanda da pormi o hai bisogno di ricevere informazioni su qualun
 
 ---
 
-Per continuare a navigare il mio sito [ricomincia dalla home page](//www.eliocarchidi.com/).
+Per continuare a navigare il sito [ricomincia dalla home page](https://www.eliocarchidi.com/).
+
+</div>
