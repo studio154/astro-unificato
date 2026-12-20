@@ -11,9 +11,9 @@ image: ""
 
  Brochure Fotografica Hairstyle e Moda Capelli
 
-[Clicca su questo link o sul pulsante per scaricare la raccolta che hai richiesto!](https://www.eliocarchidi.com/Servizi_Fotografici_Hairstyles_Acconciature_Fotografo_Elio_Carchidi.pdf)
+[Clicca su questo link o sul pulsante per scaricare la raccolta che hai richiesto!](https://download.eliocarchidi.com/b/H8J4k)
 
-[SCARICA ORA!](https://www.eliocarchidi.com/Servizi_Fotografici_Hairstyles_Acconciature_Fotografo_Elio_Carchidi.pdf)
+[SCARICA ORA!](https://download.eliocarchidi.com/b/H8J4k)
 
 ---
 
