@@ -1,34 +1,72 @@
 ---
-title: "Fotografo Vicino a Me."
+title: "Fotografo vicino a me: ritratto professionale a Roma"
 pubDate: 2022-11-06
-description: "!(https://media.eliocarchidi.com/uploads/2014/11/Ritratto-fotografia-tondo-Elio_Closeup02.jpg) Conoscersi di persona è molto importante! INCONTRO GRATU"
-image: ""
+description: "Cerchi un fotografo vicino a Roma? Fotografo ritrattista professionale a Porta Maggiore, con sessioni su appuntamento, colloquio iniziale e ritratto fine-art."
+image: "https://media.eliocarchidi.com/uploads/2014/11/Ritratto-fotografia-tondo-Elio_Closeup02.jpg"
+pageStyle: "wide"
+canonical: "https://www.eliocarchidi.com/fotografo-vicino-a-me"
 ---
 
-![](https://media.eliocarchidi.com/uploads/2014/11/Ritratto-fotografia-tondo-Elio_Closeup02.jpg)
+# Fotografo vicino a me: ritratti a Roma
 
-Conoscersi di persona è molto importante!
+Cerchi un fotografo vicino a Roma per un ritratto professionale, personale o artistico? Ricevo su appuntamento nel mio atelier di **Porta Maggiore**, in Via Casilina 3A, a pochi minuti dai quartieri del centro.
 
-## **INCONTRO GRATUITO**
+Ogni seduta parte da un confronto sul tipo di ritratto di cui hai bisogno: fotografia corporate, ritratto fine-art, presentazione professionale, ritratto di coppia o una sessione familiare.
 
-Hai bisogno di un suggerimento?
+<img
+  class="author-avatar"
+  src="https://media.eliocarchidi.com/uploads/2014/11/Ritratto-fotografia-tondo-Elio_Closeup02.jpg"
+  alt="Elio Carchidi, fotografo ritrattista a Roma"
+/>
 
-Vuoi proporre una tua idea o semplicemente vuoi conoscermi?
+## Incontro gratuito
 
-Incontriamoci. **Fissa un appuntamento**, senza alcun impegno!
+Hai un progetto, una proposta o vuoi conoscere il mio modo di lavorare prima di prenotare?
 
-[CALENDARIO](https://hub.eliocarchidi.com/meetings/prenotazioni/incontro-gratuito)
+Possiamo organizzare un primo incontro senza impegno per chiarire obiettivi, luce, location, tempi e investimento.
 
-## **PRENOTA UN SERVIZIO**
+**[Richiedi un incontro gratuito →](/contatti)**
 
-Come ritrattista di lunga esperienza, ti offro **servizi fotografici prestigiosi**, da solo, in coppia o in famiglia, per un’esperienza indimenticabile e senza tempo.
+## Sessioni fotografiche su misura
 
-[I servizi](https://italy-photographer.eliocarchidi.com/photo-shooting-shop/)
+Come ritrattista professionista, realizzo sessioni per singoli, coppie, famiglie, professionisti, artisti e aziende. Puoi scegliere il livello della seduta in base al tempo disponibile, alle immagini da ottenere e alla modalità di stampa.
 
-## **PRENOTA UNA LEZIONE**
+- Ritratto professionale per sito, social, libro o presentazione
+- Ritratto personale e fine-art
+- Servizio di coppia o familiare
+- Fotografia corporate e ritratti editoriali
 
-Concentrati sulle **cose che contano in fotografia**.
+**[Scopri le sessioni private →](/atelier/sessioni-private)** · **[Consulta prezzi e formule →](/foto-ritratto-prezzi)** · **[Guarda il portfolio →](/portfolio)**
 
-Approfondisci gli argomenti che ti interessano con lezioni riservate e personalizzate. (*Le lezioni sono disponibili per livelli junior e senior*).
+## Dove ricevo
 
-[Le lezioni](https://www.eliocarchidi.com/formazione-fotografica/lezioni-di-fotografia/)
+L'atelier è a **Roma, Porta Maggiore**, in Via Casilina 3A. Ricevo esclusivamente su appuntamento.
+
+Il punto è collegato alle principali zone della città e può essere raggiunto anche da chi viene da zone limitrofe o da fuori Roma. Prima della seduta viene concordata la location più adatta al progetto.
+
+**[Dove si trova l'atelier →](/dove-lavoro)** · **[Richiedi disponibilità →](/contatti)**
+
+<div class="vicino-a-me-contatti">
+
+**Telefono:** [06 45256272](tel:+390645256272)
+
+**WhatsApp:** [388 3232460](https://wa.me/393883232460)
+
+Ricevo **esclusivamente su appuntamento**.
+
+<iframe
+  title="Mappa dell'atelier Elio Carchidi in Via Casilina 3A, Roma"
+  src="https://www.google.com/maps?q=Via+Casilina+3A,+00182+Roma&output=embed"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+></iframe>
+
+**[Apri il percorso su Google Maps →](https://www.google.com/maps/dir/?api=1&destination=Via+Casilina+3A,+00182+Roma)**
+
+</div>
+
+## Lezioni e consulenza fotografica
+
+Se cerchi un fotografo vicino a te per approfondire tecniche, luce, ritratto o fotografia professionale, sono disponibili lezioni e consulenze personalizzate.
+
+**[Scopri le lezioni di fotografia →](https://www.eliocarchidi.com/formazione-fotografica)**
