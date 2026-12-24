@@ -2,7 +2,9 @@
 title: "Grazie per essere qui!"
 pubDate: 2024-02-17
 description: "!Fotografo Professionista Roma Elio Carchidi(https://media.eliocarchidi.com/uploads/2017/02/fotografo-professionista-roma-elio-carchidi-2.png) Grazie p"
-image: ""
+image: "https://media.eliocarchidi.com/uploads/2014/11/Ritratto-fotografia-tondo-Elio_Closeup02.jpg"
+pageStyle: "wide"
+canonical: "https://www.eliocarchidi.com/il-meglio-della-fotografia-a-roma"
 ---
 
 ![Fotografo Professionista Roma Elio Carchidi](https://media.eliocarchidi.com/uploads/2017/02/fotografo-professionista-roma-elio-carchidi-2.png)
