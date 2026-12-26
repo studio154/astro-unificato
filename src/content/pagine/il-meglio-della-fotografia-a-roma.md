@@ -49,7 +49,7 @@ Non tutti i servizi fotografici possono essere ricondotti a un pacchetto standar
 
 Se hai esigenze specifiche, possiamo valutare insieme il progetto e preparare una proposta personalizzata, in funzione degli obiettivi, delle modalità di realizzazione e del risultato che desideri ottenere.
 
-[**Richiedi un preventivo personalizzato**](https://www.eliocachidi.com/contatti)
+[**Richiedi un preventivo personalizzato**](https://www.eliocarchidi.com/contatti)
 
 ---
 
